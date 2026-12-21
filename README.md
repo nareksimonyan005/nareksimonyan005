@@ -1,16 +1,19 @@
-## Hi there 👋
+# Narek Simonyan
 
-<!--
-**nareksimonyan005/nareksimonyan005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web design | Web development | Digital solutions
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm exploring web design and development, with an interest in creating thoughtful, useful digital experiences.
+
+## Interests
+
+Web design and user experience, programming and web development, and creating digital solutions.
+
+## Projects
+
+Projects will be added here as they are ready.
+
+## Contact
+
+Portfolio and contact details will be added here in the future.
